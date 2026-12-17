@@ -1,0 +1,877 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="The Curated Self explores gender, identity, and self-expression in digital spaces.">
+
+    <title>The Curated Self — Who Are You?</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+<style>
+    .hero {
+        align-items: stretch !important;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        min-height: 0 !important;
+        height: auto !important;
+        scroll-margin-top: 0 !important;
+    }
+
+    .hero-content {
+        margin-top: 140px !important;
+        padding-top: 0 !important;
+    }
+
+    .hero-art {
+        transform: translateY(-20px);
+    }
+
+    .hero-story {
+        font-family: Georgia, serif !important;
+        font-size: 15px !important;
+        line-height: 1.9 !important;
+        color: #8B7778 !important;
+        font-style: italic !important;
+        margin-top: 22px !important;
+        margin-bottom: 32px !important;
+        max-width: 450px !important;
+    }
+
+    .primary-button {
+        font-size: 16px !important;
+        padding: 18px 32px !important;
+        min-width: 190px !important;
+        text-align: center !important;
+    }
+
+/* ==============================
+   ANYA'S STORY SECTIONS
+============================== */
+
+.anya-intro,
+.behind-image,
+.anya-conflict,
+.anya-choices {
+    padding: 100px 9%;
+    scroll-margin-top: 80px;
+}
+
+.anya-intro {
+    background: #F6F0EB;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.section-heading h2,
+.behind-image h2,
+.conflict-heading h2,
+.choices-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: #211D1E;
+    margin: 15px 0 25px;
+}
+
+.section-heading h2 em,
+.behind-image h2 em,
+.conflict-heading h2 em,
+.choices-heading h2 em {
+    color: #A83250;
+}
+
+.anya-intro-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.anya-intro-text {
+    max-width: 650px;
+}
+
+.anya-intro-text p,
+.behind-image-header > p:last-child,
+.identity-card > p:not(.identity-label),
+.identity-note,
+.conflict-heading > p:last-child,
+.conflict-item p,
+.choices-heading > p:last-child,
+.choice-box > p:not(.choice-number),
+.choices-note {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #71686A;
+}
+
+.anya-intro-text p {
+    margin-bottom: 20px;
+}
+
+.anya-intro-quote {
+    padding: 35px;
+    background: #EED9D9;
+    border-radius: 4px;
+}
+
+.anya-intro-quote span {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    color: #A83250;
+    line-height: 0.8;
+}
+
+.anya-intro-quote p {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.5;
+    color: #A83250;
+}
+
+/* BEHIND THE IMAGE */
+
+.behind-image {
+    background: #FFFFFF;
+}
+
+.behind-image-header {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.identity-comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.identity-card {
+    padding: 45px;
+    min-height: 310px;
+}
+
+.public-self {
+    background: #F6F0EB;
+}
+
+.private-self {
+    background: #EED9D9;
+}
+
+.identity-label,
+.conflict-item > span,
+.choice-number {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #A83250;
+    font-weight: 700;
+}
+
+.identity-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: 400;
+    color: #211D1E;
+    margin: 30px 0 18px;
+}
+
+.identity-note {
+    max-width: 650px;
+    margin: 35px auto 0;
+    text-align: center;
+    font-style: italic;
+}
+
+/* THE CONFLICT WITHIN */
+
+.anya-conflict {
+    background: #F6F0EB;
+}
+
+.conflict-heading {
+    max-width: 650px;
+    margin-bottom: 60px;
+}
+
+.conflict-list {
+    max-width: 850px;
+    margin-left: auto;
+}
+
+.conflict-item {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 25px;
+    padding: 30px 0;
+    border-top: 1px solid #DCCBC7;
+}
+
+.conflict-item:last-child {
+    border-bottom: 1px solid #DCCBC7;
+}
+
+.conflict-item > span {
+    padding-top: 8px;
+}
+
+.conflict-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #211D1E;
+    margin-bottom: 10px;
+}
+
+.conflict-item p {
+    max-width: 650px;
+}
+
+/* INTERACTIVE STORY */
+
+.anya-choices {
+    background: #211D1E;
+}
+
+.choices-heading {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.choices-heading h2 {
+    color: #F6F0EB;
+}
+
+.choices-heading > p:last-child {
+    color: #C7B9B9;
+}
+
+.choices-heading .eyebrow {
+    color: #DCA0A9;
+}
+
+.choice-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 50px;
+    background: #F6F0EB;
+    border-radius: 4px;
+}
+
+.choice-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #211D1E;
+    margin: 20px 0;
+}
+
+.choice-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.choice-button {
+    width: 100%;
+    padding: 17px 20px;
+    background: transparent;
+    border: 1px solid #D9BFC0;
+    color: #A83250;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.choice-button:hover {
+    background: #EED9D9;
+    border-color: #A83250;
+    padding-left: 27px;
+}
+
+.choice-result {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #DCCBC7;
+}
+
+.choice-result h3 {
+    font-size: 26px;
+}
+
+.choice-reset {
+    margin-top: 15px;
+    border: none;
+    background: transparent;
+    color: #A83250;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.choices-note {
+    max-width: 650px;
+    margin: 30px auto 0;
+    text-align: center;
+    color: #C7B9B9;
+}
+
+/* RESULT VISIBILITY */
+
+.choice-result[hidden] {
+    display: none !important;
+}
+
+.choice-result:not([hidden]) {
+    display: block !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .anya-intro,
+    .behind-image,
+    .anya-conflict,
+    .anya-choices {
+        padding: 70px 7%;
+    }
+
+    .anya-intro-content,
+    .identity-comparison {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .anya-intro-quote {
+        padding: 28px;
+    }
+
+    .identity-card {
+        padding: 30px;
+        min-height: auto;
+    }
+
+    .conflict-item {
+        grid-template-columns: 35px 1fr;
+        gap: 15px;
+    }
+
+    .choice-box {
+        padding: 28px 22px;
+    }
+
+    .choice-box h3 {
+        font-size: 25px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">THE CURATED SELF.</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#anya">Anya's Story</a>
+            <a href="#behind-image">Behind the Image</a>
+            <a href="#conflict">The Conflict</a>
+            <a href="#choices">Your Choice</a>
+            <a href="#performance">Explore</a>
+            <a href="#expectations">Learn</a>
+            <a href="#reflection">Reflect</a>
+            <a href="#closing">Take Action</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">
+                IDENTITY · GENDER · DIGITAL CULTURE
+            </p>
+
+            <h1>
+                Who are you<br>
+                when everyone<br>
+                <em>is watching?</em>
+            </h1>
+
+            <p class="hero-description">
+                An exploration of gender, identity, and self-expression
+                in the spaces we create and inhabit online.
+            </p>
+
+            <p class="hero-story">
+                Anya Butler has always been careful about the image she presents to the world. With a relationship to maintain, expectations to meet, and feelings she has yet to make sense of, she finds herself caught between the person everyone knows and the parts of herself she is still afraid to acknowledge.
+            </p>
+
+            <a href="#anya" class="primary-button">
+                Start Exploring ↓
+            </a>
+        </div>
+
+        <!-- PORTRAIT COLLAGE -->
+        <div class="hero-art">
+            <img
+                src="images/curated-portrait.png"
+                alt="Fragmented editorial portrait exploring digital identity"
+                class="hero-collage"
+            >
+        </div>
+    </section>
+
+    <!-- ANYA'S STORY -->
+    <section class="anya-intro" id="anya">
+        <div class="section-heading">
+            <p class="eyebrow">A STORY OF IDENTITY</p>
+            <h2>The girl behind<br>the <em>perfect image.</em></h2>
+        </div>
+
+        <div class="anya-intro-content">
+            <div class="anya-intro-text">
+                <p>
+                    To everyone around her, Anya Butler seems to have
+                    everything figured out. She is admired, well-liked,
+                    and surrounded by people who believe they know her.
+                </p>
+
+                <p>
+                    She has a reputation to maintain, a relationship
+                    to navigate, and expectations she feels she must
+                    live up to. But beneath the image she presents
+                    lies a side of herself that she struggles to understand.
+                </p>
+
+                <p>
+                    As she begins to confront feelings she cannot easily
+                    explain, Anya finds herself caught between what
+                    others expect of her and what she truly wants.
+                </p>
+            </div>
+
+            <div class="anya-intro-quote">
+                <span>“</span>
+                <p>
+                    Sometimes, the hardest person to be honest with
+                    is yourself.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEHIND THE IMAGE -->
+    <section class="behind-image" id="behind-image">
+        <div class="behind-image-header">
+            <p class="eyebrow">THE PUBLIC SELF / THE PRIVATE SELF</p>
+            <h2>Behind the <em>image.</em></h2>
+            <p>
+                There is more to Anya than what people see.
+                Her life is shaped by two realities: the person
+                she allows the world to know and the person
+                she is still trying to understand.
+            </p>
+        </div>
+
+        <div class="identity-comparison">
+            <div class="identity-card public-self">
+                <p class="identity-label">01 / THE PUBLIC SELF</p>
+                <h3>The Anya<br>everyone knows.</h3>
+                <p>
+                    Confident. Admired. Put together.
+                    Anya knows how to navigate the expectations
+                    placed upon her. She maintains relationships
+                    and an image that others can easily accept.
+                </p>
+            </div>
+
+            <div class="identity-card private-self">
+                <p class="identity-label">02 / THE PRIVATE SELF</p>
+                <h3>The Anya<br>few people see.</h3>
+                <p>
+                    Uncertain. Conflicted. Still discovering.
+                    Behind the image are feelings, questions,
+                    and parts of herself that she is not yet
+                    ready to share with the people around her.
+                </p>
+            </div>
+        </div>
+
+        <p class="identity-note">
+            The difference between these two versions of Anya
+            reveals how much of ourselves we sometimes keep hidden
+            to feel accepted.
+        </p>
+    </section>
+
+    <!-- THE CONFLICT WITHIN -->
+    <section class="anya-conflict" id="conflict">
+        <div class="conflict-heading">
+            <p class="eyebrow">WHAT SHE CANNOT SAY</p>
+            <h2>The conflict<br><em>within.</em></h2>
+            <p>
+                Anya's struggle is not simply about choosing
+                between two people or two versions of herself.
+                It is about confronting feelings that challenge
+                the life she has learned to present to others.
+            </p>
+        </div>
+
+        <div class="conflict-list">
+            <div class="conflict-item">
+                <span>01</span>
+                <div>
+                    <h3>Feelings and Identity</h3>
+                    <p>
+                        Her growing feelings for Elise make her question
+                        what she understands about herself, especially
+                        when those feelings are difficult to acknowledge.
+                    </p>
+                </div>
+            </div>
+
+            <div class="conflict-item">
+                <span>02</span>
+                <div>
+                    <h3>Faith and Expectations</h3>
+                    <p>
+                        The beliefs and expectations surrounding her
+                        influence how she sees her feelings, creating
+                        tension between what she has been taught
+                        and what she experiences.
+                    </p>
+                </div>
+            </div>
+
+            <div class="conflict-item">
+                <span>03</span>
+                <div>
+                    <h3>Fear of Judgment</h3>
+                    <p>
+                        The possibility of being misunderstood or
+                        rejected makes honesty difficult. Sometimes,
+                        hiding parts of herself feels safer than
+                        allowing others to see them.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE STORY -->
+    <section class="anya-choices" id="choices">
+        <div class="choices-heading">
+            <p class="eyebrow">AN INTERACTIVE MOMENT</p>
+            <h2>What would<br><em>you reveal?</em></h2>
+            <p>
+                Imagine being in Anya's position.
+                When your identity, relationships, and reputation
+                feel like they are being watched, what would you do?
+            </p>
+        </div>
+
+        <div class="choice-box">
+            <p class="choice-number">A MOMENT TO CONSIDER</p>
+
+            <h3>
+                Someone asks you about a part of yourself
+                that you are not ready to share.
+            </h3>
+
+            <p>
+                You want to be honest, but you are afraid
+                of how the people around you might react.
+            </p>
+
+            <div class="choice-options">
+
+                <button
+                    type="button"
+                    class="choice-button"
+                    data-choice="hide"
+                    onclick="
+                        document.getElementById('choice-title').textContent = 'Keeping yourself safe.';
+                        document.getElementById('choice-description').textContent = 'Choosing privacy can be a way of protecting yourself. You are not obligated to share parts of your identity before you feel ready.';
+                        document.getElementById('choice-result').hidden = false;
+                    "
+                >
+                    Keep it to yourself
+                </button>
+
+                <button
+                    type="button"
+                    class="choice-button"
+                    data-choice="partial"
+                    onclick="
+                        document.getElementById('choice-title').textContent = 'Sharing on your own terms.';
+                        document.getElementById('choice-description').textContent = 'You can express yourself while maintaining boundaries. Deciding what to reveal and when to reveal it is also an act of self-expression.';
+                        document.getElementById('choice-result').hidden = false;
+                    "
+                >
+                    Share only what feels safe
+                </button>
+
+                <button
+                    type="button"
+                    class="choice-button"
+                    data-choice="open"
+                    onclick="
+                        document.getElementById('choice-title').textContent = 'Allowing yourself to be seen.';
+                        document.getElementById('choice-description').textContent = 'Being honest can feel freeing, but it can also make you vulnerable to judgment. Your feelings deserve respect, regardless of how others respond.';
+                        document.getElementById('choice-result').hidden = false;
+                    "
+                >
+                    Be honest about how you feel
+                </button>
+
+            </div>
+
+            <div class="choice-result" id="choice-result" hidden>
+                <p class="eyebrow">YOUR CHOICE</p>
+                <h3 id="choice-title"></h3>
+                <p id="choice-description"></p>
+
+                <button
+                    type="button"
+                    class="choice-reset"
+                    onclick="document.getElementById('choice-result').hidden = true;"
+                >
+                    Make another choice ↻
+                </button>
+            </div>
+        </div>
+
+        <p class="choices-note">
+            There is no universally correct answer.
+            Every person has their own reasons for what
+            they choose to reveal or keep private.
+        </p>
+    </section>
+
+    <!-- SECTION 01: THE PERFORMANCE -->
+    <section class="intro section-padding" id="performance">
+        <div class="section-label">
+            THE PERFORMANCE
+        </div>
+
+        <div class="intro-grid">
+            <h2>
+                Are we showing<br>
+                <em>who we are,</em><br>
+                or who we think<br>
+                people want to see?
+            </h2>
+
+            <div class="intro-text">
+                <p>
+                    Social media gives us the freedom to present ourselves
+                    in different ways. We choose what to share, what to hide,
+                    and how we want others to perceive us.
+                </p>
+
+                <p>
+                    But self-expression does not always happen without
+                    pressure. Sometimes, our online identities are shaped
+                    by expectations, social approval, and the desire to belong.
+                </p>
+
+                <p class="highlight-text">
+                    Our digital selves are personal, but they are also
+                    influenced by the world watching us.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 02: THE EXPECTATIONS -->
+    <section class="expectations section-padding" id="expectations">
+        <div class="section-label">
+            THE EXPECTATIONS
+        </div>
+
+        <h2 class="section-heading">
+            The expectations<br>
+            behind the screen.
+        </h2>
+
+        <p class="section-subtitle">
+            Gender can influence how people feel expected to look,
+            behave, and present themselves online.
+        </p>
+
+        <div class="expectation-grid">
+            <article class="expectation-card">
+                <span class="card-number">01</span>
+                <h3>Appearance</h3>
+                <p>
+                    Beauty standards and visual trends can reinforce
+                    expectations about how femininity and masculinity
+                    should look.
+                </p>
+            </article>
+
+            <article class="expectation-card">
+                <span class="card-number">02</span>
+                <h3>Expression</h3>
+                <p>
+                    People may feel pressure to adjust their clothing,
+                    language, interests, or behavior to fit gender
+                    expectations.
+                </p>
+            </article>
+
+            <article class="expectation-card">
+                <span class="card-number">03</span>
+                <h3>Acceptance</h3>
+                <p>
+                    Likes, comments, and online reactions can influence
+                    what people feel comfortable sharing about themselves.
+                </p>
+            </article>
+        </div>
+
+        <div class="quote-block">
+            <span class="quote-mark">“</span>
+            <p>
+                The freedom to express ourselves online also means
+                questioning the expectations that shape how we are seen.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 03: INTERACTIVE REFLECTION -->
+    <section class="reflection section-padding" id="reflection">
+        <div class="section-label">
+            A MOMENT OF REFLECTION
+        </div>
+
+        <h2 class="section-heading">
+            How much of yourself<br>
+            do you show online?
+        </h2>
+
+        <p class="section-subtitle">
+            Take a moment to reflect on your own experiences.
+            There are no right or wrong answers.
+        </p>
+
+        <div class="quiz-container">
+            <div class="quiz-progress" id="quizProgress">
+                QUESTION 01 OF 03
+            </div>
+
+            <h3 id="question">
+                Do you present yourself differently online
+                compared to how you are offline?
+            </h3>
+
+            <div class="quiz-options" id="quizOptions">
+                <button type="button" class="quiz-option" data-value="0">
+                    Yes, quite differently.
+                </button>
+
+                <button type="button" class="quiz-option" data-value="1">
+                    Sometimes.
+                </button>
+
+                <button type="button" class="quiz-option" data-value="2">
+                    No, I'm mostly the same.
+                </button>
+            </div>
+
+            <button type="button" class="next-button" id="nextButton" disabled>
+                Next Question →
+            </button>
+
+            <div
+                id="quizResult"
+                class="quiz-result"
+                aria-live="polite"
+            ></div>
+        </div>
+    </section>
+
+    <!-- SECTION 04: BEYOND THE PROFILE -->
+    <section class="closing section-padding" id="closing">
+        <div class="section-label">
+            BEYOND THE PROFILE
+        </div>
+
+        <div class="closing-content">
+            <p class="eyebrow">
+                A FINAL THOUGHT
+            </p>
+
+            <h2>
+                You are more<br>
+                than your <em>profile.</em>
+            </h2>
+
+            <p>
+                Your identity does not have to fit an algorithm,
+                an aesthetic, or someone else's expectations.
+                You deserve the freedom to express yourself
+                without having to become someone else.
+            </p>
+
+            <span class="closing-highlight">
+                Be seen on your own terms.
+            </span>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="logo">
+            THE CURATED SELF.
+        </a>
+
+        <p>
+            An exploration of gender, identity, and digital self-expression.
+        </p>
+
+        <p class="footer-tag">
+            #TheCuratedSelf
+        </p>
+
+        <p class="copyright">
+            A multimedia project for MMS 111.
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="main.js"></script>
+
+</body>
+</html>
+```

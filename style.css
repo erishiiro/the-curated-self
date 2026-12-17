@@ -1,0 +1,588 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+:root {
+    --cream: #F6F0EB;
+    --pink: #DCA0A9;
+    --dark-pink: #A83250;
+    --black: #211D1E;
+    --gray: #71686A;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--black);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    line-height: 1.12;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.section-padding {
+    padding: 110px 9%;
+}
+
+.section-label {
+    color: var(--dark-pink);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    width: 100%;
+    padding: 24px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(246, 240, 235, 0.96);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a {
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--dark-pink);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 24px;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 620px;
+    padding: 90px 9%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 45px;
+    overflow: hidden;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--dark-pink);
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 82px);
+    letter-spacing: -2px;
+}
+
+.hero h1 em,
+.intro h2 em,
+.closing h2 em {
+    color: var(--dark-pink);
+    font-weight: 500;
+}
+
+.hero-description {
+    color: var(--gray);
+    max-width: 430px;
+    margin: 25px 0 30px;
+    font-size: 15px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--black);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   HERO ARTWORK
+========================= */
+
+.hero-art {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pink-shape {
+    position: absolute;
+    width: 85%;
+    height: 85%;
+    background: var(--pink);
+    border-radius: 48% 52% 35% 65%;
+    transform: rotate(-12deg);
+}
+
+.portrait-placeholder {
+    width: 75%;
+    height: 370px;
+    position: relative;
+    z-index: 2;
+    background:
+        linear-gradient(145deg, #BDA9A4, #796B6B);
+    border: 10px solid var(--cream);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: 13px;
+    letter-spacing: 2px;
+    box-shadow: 0 10px 35px #00000020;
+}
+
+.social-bubble {
+    position: absolute;
+    z-index: 3;
+    background: white;
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+.bubble-one {
+    right: 0;
+    top: 30%;
+}
+
+.bubble-two {
+    right: 5%;
+    bottom: 20%;
+}
+
+.star-decoration {
+    position: absolute;
+    z-index: 3;
+    top: 5%;
+    right: 2%;
+    font-size: 48px;
+    color: var(--dark-pink);
+}
+
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro {
+    background: white;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.intro h2 {
+    font-size: clamp(40px, 5vw, 62px);
+}
+
+.intro-text p {
+    margin-bottom: 20px;
+    color: var(--gray);
+    font-size: 15px;
+}
+
+.highlight-text {
+    color: var(--dark-pink) !important;
+    font-weight: 700;
+}
+
+
+/* =========================
+   EXPECTATIONS
+========================= */
+
+.expectations {
+    background: var(--cream);
+}
+
+.section-heading {
+    font-size: clamp(38px, 5vw, 58px);
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    color: var(--gray);
+    max-width: 570px;
+    font-size: 15px;
+    margin-bottom: 50px;
+}
+
+.expectation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.expectation-card {
+    background: white;
+    padding: 35px 28px;
+    min-height: 255px;
+    border: 1px solid #E8DCD7;
+    transition: 0.3s;
+}
+
+.expectation-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px #0000000D;
+}
+
+.card-number {
+    color: var(--dark-pink);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.expectation-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    margin: 20px 0 12px;
+}
+
+.expectation-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.quote-block {
+    margin-top: 80px;
+    padding: 45px;
+    background: #EED9D9;
+    text-align: center;
+}
+
+.quote-mark {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    color: var(--dark-pink);
+    line-height: 1;
+}
+
+.quote-block p {
+    max-width: 650px;
+    margin: auto;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-style: italic;
+}
+
+
+/* =========================
+   REFLECTION / QUIZ
+========================= */
+
+.reflection {
+    background: white;
+}
+
+.quiz-container {
+    max-width: 750px;
+    margin: auto;
+    padding: 45px;
+    background: var(--cream);
+    border: 1px solid #E8DCD7;
+}
+
+.quiz-progress {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--dark-pink);
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.quiz-container h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+.quiz-options {
+    display: grid;
+    gap: 12px;
+}
+
+.quiz-option {
+    text-align: left;
+    padding: 16px 20px;
+    background: white;
+    border: 1px solid #DED2CC;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.quiz-option:hover,
+.quiz-option.selected {
+    background: #EED9D9;
+    border-color: var(--dark-pink);
+}
+
+.next-button {
+    margin-top: 30px;
+    padding: 13px 25px;
+    border: none;
+    background: var(--black);
+    color: white;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.next-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.next-button:not(:disabled):hover {
+    background: var(--dark-pink);
+}
+
+.quiz-result {
+    display: none;
+    margin-top: 30px;
+    padding: 25px;
+    background: #EED9D9;
+    line-height: 1.8;
+}
+
+.quiz-result h3 {
+    color: var(--dark-pink);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.quiz-result p {
+    font-size: 14px;
+    color: var(--black);
+}
+
+
+/* =========================
+   CLOSING
+========================= */
+
+.closing {
+    background: var(--black);
+    color: white;
+    text-align: center;
+}
+
+.closing .section-label,
+.closing .eyebrow {
+    color: var(--pink);
+}
+
+.closing-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.closing h2 {
+    font-size: clamp(55px, 7vw, 90px);
+    margin-bottom: 30px;
+}
+
+.closing h2 em {
+    color: var(--pink);
+}
+
+.closing-content > p:not(.eyebrow) {
+    color: #D0C7C7;
+    max-width: 550px;
+    margin: auto;
+    font-size: 15px;
+}
+
+.closing-highlight {
+    display: inline-block;
+    margin-top: 35px;
+    color: var(--pink);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 26px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 45px 9%;
+    text-align: center;
+    background: #171415;
+    color: white;
+}
+
+footer .logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #C6BDBD;
+}
+
+.footer-tag {
+    color: var(--pink);
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+.copyright {
+    border-top: 1px solid #393233;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: var(--cream);
+        flex-direction: column;
+        gap: 18px;
+        border-top: 1px solid #E8DCD7;
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .hero-art {
+        min-height: 350px;
+    }
+
+    .portrait-placeholder {
+        height: 300px;
+    }
+
+    .section-padding {
+        padding: 75px 7%;
+    }
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .expectation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-block {
+        padding: 35px 20px;
+    }
+
+    .quote-block p {
+        font-size: 21px;
+    }
+
+    .quiz-container {
+        padding: 25px;
+    }
+
+    .closing h2 {
+        font-size: 55px;
+    }
+
+}
